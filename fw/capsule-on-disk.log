@@ -1,9 +1,9 @@
-root@c1200-adas:~# warning: phy_calibration=0xffffffff 
+warning: phy_calibration=0xffffffff 
 warning: phy_calibration=0xffffffff 
 
 BL2-NOTICE  :BL2: Built : 00:03:05, Nov  6 2025
 Hit ctrl+x to stop autoboot: 0
-BL2-NOTICE  :BL2: Booting BL31 [3680132]
+BL2-NOTICE  :BL2: Booting BL31 [3646261]
 host->align_buffer:0000000005170000
 host->align_buffer:0000000005170000
 dwmmc0@22200000: 0, dwmmc1@22300000: 1
@@ -19,7 +19,7 @@ U-Boot 2022.07+ (Nov 05 2026 - 13:20:07 +0800)BST C1200 ADAS UPdate New
 Autoboot in 3 seconds, hit ctrl+c to stop
 uhs_en:0
 trying mode HS200 (200MHz) width 4 (at 200 MHz)
-tuning best:20 fffff
+tuning best:19 7ffff
 switch to partitions #0, OK
 mmc0(part 0) is current device
 uhs_en:0
@@ -43,88 +43,87 @@ Welcome to GRUB!
 
 error: no such device: ((hd0,gpt1)/efi/boot)/EFI/BOOT/grub.cfg.
 error: serial port `com0' isn't found.
-                                                                                                                                                                                                                
-                                                                                             GNU GRUB  version 2.06                                                                                             
-                                                                                                                                                                                                                
- ┌────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐ 
- │ Linux Boot                                                                                                                                                                                                 │ 
- │*bbr/bsa                                                                                                                                                                                                    │ 
- │ SCT for Security Interface Extension (optional)                                                                                                                                                            │ 
- │ Linux Boot for Security Interface Extension (optional)                                                                                                                                                     │ 
- │                                                                                                                                                                                                            │ 
- │                                                                                                                                                                                                            │ 
- │                                                                                                                                                                                                            │ 
- │                                                                                                                                                                                                            │ 
- │                                                                                                                                                                                                            │ 
- │                                                                                                                                                                                                            │ 
- │                                                                                                                                                                                                            │ 
- │                                                                                                                                                                                                            │ 
- │                                                                                                                                                                                                            │ 
- │                                                                                                                                                                                                            │ 
- │                                                                                                                                                                                                            │ 
- │                                                                                                                                                                                                            │ 
- │                                                                                                                                                                                                            │ 
- │                                                                                                                                                                                                            │ 
- │                                                                                                                                                                                                            │ 
- │                                                                                                                                                                                                            │ 
- │                                                                                                                                                                                                            │ 
- │                                                                                                                                                                                                            │ 
- │                                                                                                                                                                                                            │ 
- │                                                                                                                                                                                                            │ 
- │                                                                                                                                                                                                            │ 
- │                                                                                                                                                                                                            │ 
- │                                                                                                                                                                                                            │ 
- │                                                                                                                                                                                                            │ 
- │                                                                                                                                                                                                            │ 
- │                                                                                                                                                                                                            │ 
- │                                                                                                                                                                                                            │ 
- └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘ 
-                                                                                                                                                                                                                
-      Use the ▲ and ▼ keys to select which entry is highlighted.                                                                                                                                                
-      Press enter to boot the selected OS, `e' to edit the commands before booting or `c' for a command-line.                                                                                                   
-                                                                                                                                                                                                                
-                                                                                                                                                                                                                
-/EndEntire                                                                                                                                                                                                      
-file path: /HardwareVendor(e61d73b9-a384-4acc-aeab-82e828f3628b)[0: ]/UnknownMessaging(1a)/UnknownMessaging(1a)/HD(1,800,32000,13b49fad95986f4e,2,2)/File(\EFI\BOOT)/File(Shell.efi)/EndEntire                  
-UEFI Interactive Shell v2.2                                                                                                                                                                                     
-EDK II                                                                                                                                                                                                          
-UEFI v2.90 (Das U-Boot, 0x20220700)                                                                                                                                                                             
-Mapping table                                                                                                                                                                                                   
-      FS0: Alias(s):HD0b:;BLK2:                                                                                                                                                                                 
-          /VenHw(e61d73b9-a384-4acc-aeab-82e828f3628b)/SD(1)/SD(1)/HD(1,GPT,ad9fb413-9895-4e6f-afdf-151f73f95331,0x800,0x32000)                                                                                 
-      FS1: Alias(s):HD0c:;BLK3:                                                                                                                                                                                 
-          /VenHw(e61d73b9-a384-4acc-aeab-82e828f3628b)/SD(1)/SD(1)/HD(2,GPT,4491cc92-efd8-49c5-b6d6-79e30947620c,0x32800,0xcf2f0)                                                                               
-      FS2: Alias(s):HD0d:;BLK4:                                                                                                                                                                                 
-          /VenHw(e61d73b9-a384-4acc-aeab-82e828f3628b)/SD(1)/SD(1)/HD(3,GPT,90489a78-a00e-4df4-9728-27a0308efe12,0x102000,0x19000)                                                                              
-     BLK0: Alias(s):                                                                                                                                                                                            
-          /VenHw(e61d73b9-a384-4acc-aeab-82e828f3628b)/eMMC(0)/eMMC(0)                                                                                                                                          
-     BLK1: Alias(s):                                                                                                                                                                                            
-          /VenHw(e61d73b9-a384-4acc-aeab-82e828f3628b)/SD(1)/SD(1)                                                                                                                                              
-No SimpleTextInputEx was found. CTRL-based features are not usable.                                                                                                                                             
-No SimpleTextInputEx was found. CTRL-based features are not usable.                                                                                                                                             
-Press ESC in 5 seconds to skip startup.nsh or any other key to continue.                                                                                                                                        
-Shell> FS2:                                                                                                                                                                                                     
-FS2:\> FS0:                                                                                                                                                                                                     
-FS0:\>                                                                                                                                                                                                          
-FS0:\>                                                                                                                                                                                                          
-FS0:\> ls                                                                                                                                                                                                       
-Directory of: FS0:\                                                                                                                                                                                             
-22/06/2026  02:29             914,193  capsule1.bin                                                                                                                                                             
-08/05/2011  23:00 <DIR>             0  EFI                                                                                                                                                                      
-08/05/2011  23:00          46,940,160  Image                                                                                                                                                                    
-08/05/2011  23:00 <DIR>             0  security-interface-extension-keys                                                                                                                                        
-08/05/2011  23:00               3,717  startup.nsh                                                                                                                                                              
-22/06/2026  02:29             914,193  tampered.bin                                                                                                                                                             
-22/06/2026  02:29             912,888  unauth.bin                                                                                                                                                               
-08/05/2011  23:00                   0  yocto_image.flag                                                                                                                                                         
-          6 File(s)  49,685,151 bytes                                                                                                                                                                           
-          2 Dir(s)                                                                                                                                                                                              
-FS0:\> \EFI\BOOT\app\CapsuleApp.efi -D capsule1.bin                                                                                                                                                             
-                                                                                                                                                                                                                
-ASSERT_EFI_ERROR (Status = Not Found)                                                                                                                                                                           
-ASSERT [CapsuleApp] /home/bst/android/systemready/IR2.0/arm-systemready/arm-systemready/IR/Yocto/meta-woden/build/tmp/work/generic_arm64-oe-linux/uefi-apps/1.0-r0/edk2/MdeModulePkg/Library/UefiHiiServicesLib/UefiHiiServicesLib.c(94): !(((INTN)(RETURN_STAT                                                                                                                                                                 
-ASSERT_EFI_ERROR (Status = Not Found)                                                                                                                                                                           
-ASSERT [CapsuleApp] /home/bst/android/systemready/IR2.0/arm-systemready/arm-systemready/IR/Yocto/meta-woden/build/tmp/work/generic_arm64-oe-linux/uefi-apps/1.0-r0/edk2/MdePkg/Library/DxeServicesTableLib/DxeServicesTableLib.c(58): !(((INTN)(RETURN_STATUS)(ASSERT [CapsuleApp] /home/bst/android/systemready/IR2.0/arm-systemready/arm-systemready/IR/Yocto/meta-woden/build/tmp/work/generic_arm64-oe-linux/uefi-apps/1.0-r0/edk2/MdePkg/Library/DxeServicesTableLib/DxeServicesTableLib.c(59): gDS != ((void *) 0)                                                                                                                        
+
+                                                                          GNU GRUB  version 2.06
+
+ ┌──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │ Linux Boot                                                                                                                                                           │ 
+ │*bbr/bsa                                                                                                                                                              │
+ │ SCT for Security Interface Extension (optional)                                                                                                                      │
+ │ Linux Boot for Security Interface Extension (optional)                                                                                                               │
+ │                                                                                                                                                                      │
+ │                                                                                                                                                                      │
+ │                                                                                                                                                                      │
+ │                                                                                                                                                                      │
+ │                                                                                                                                                                      │
+ │                                                                                                                                                                      │
+ │                                                                                                                                                                      │
+ │                                                                                                                                                                      │
+ │                                                                                                                                                                      │
+ │                                                                                                                                                                      │
+ │                                                                                                                                                                      │
+ │                                                                                                                                                                      │
+ │                                                                                                                                                                      │
+ │                                                                                                                                                                      │
+ │                                                                                                                                                                      │
+ │                                                                                                                                                                      │
+ │                                                                                                                                                                      │ 
+ └──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+      Use the ▲ and ▼ keys to select which entry is highlighted.                                                                                                    
+      Press enter to boot the selected OS, `e' to edit the commands before booting or `c' for a command-line.                                                       
+                                                                                                                                                                         
+                                                                                                                                                                         
+/EndEntire
+file path: /HardwareVendor(e61d73b9-a384-4acc-aeab-82e828f3628b)[0: ]/UnknownMessaging(1a)/UnknownMessaging(1a)/HD(1,800,32000,13b49fad95986f4e,2,2)/File(\EFI\BOOT)
+/File(Shell.efi)/EndEntire
+UEFI Interactive Shell v2.2
+EDK II
+UEFI v2.90 (Das U-Boot, 0x20220700)
+Mapping table
+      FS0: Alias(s):HD0b:;BLK2:
+          /VenHw(e61d73b9-a384-4acc-aeab-82e828f3628b)/SD(1)/SD(1)/HD(1,GPT,ad9fb413-9895-4e6f-afdf-151f73f95331,0x800,0x32000)
+      FS1: Alias(s):HD0c:;BLK3:
+          /VenHw(e61d73b9-a384-4acc-aeab-82e828f3628b)/SD(1)/SD(1)/HD(2,GPT,4491cc92-efd8-49c5-b6d6-79e30947620c,0x32800,0xcf2f0)
+      FS2: Alias(s):HD0d:;BLK4:
+          /VenHw(e61d73b9-a384-4acc-aeab-82e828f3628b)/SD(1)/SD(1)/HD(3,GPT,90489a78-a00e-4df4-9728-27a0308efe12,0x102000,0x19000)
+     BLK0: Alias(s):
+          /VenHw(e61d73b9-a384-4acc-aeab-82e828f3628b)/eMMC(0)/eMMC(0)
+     BLK1: Alias(s):
+          /VenHw(e61d73b9-a384-4acc-aeab-82e828f3628b)/SD(1)/SD(1)
+No SimpleTextInputEx was found. CTRL-based features are not usable.
+No SimpleTextInputEx was found. CTRL-based features are not usable.
+Press ESC in 5 seconds to skip startup.nsh or any other key to continue.
+Shell> FS1:
+FS1:\> ls
+Directory of: FS1:\
+          0 File(s)           0 bytes
+          0 Dir(s)
+FS1:\> cd FS2:
+cd: No mapping found.
+FS1:\> FS2:
+FS2:\> ls
+Directory of: FS2:\
+08/05/2011  23:00 <DIR>             0  acs_results
+          0 File(s)           0 bytes
+          1 Dir(s)
+FS2:\> cd ..
+FS2:\> cd FS0
+cd: 'FS2:\FS0' is not a directory.
+FS2:\> cd FS0:
+cd: No mapping found.
+FS2:\> 
+FS2:\> fs0：
+'fs0：' is not recognized as an internal or external command, operable program, or script file.
+FS2:\> FS0:
+FS0:\> 
+FS0:\> 
+FS0:\> \EFI\BOOT\app\CapsuleApp.efi -D capsule1.bin
+
+ASSERT_EFI_ERROR (Status = Not Found)
+ASSERT [CapsuleApp] /home/bst/android/systemready/IR2.0/arm-systemready/arm-systemready/IR/Yocto/meta-woden/build/tmp/work/generic_arm64-oe-linux/uefi-apps/1.0-r0/edk2/MdeModulePkg/Library/UefiHiiServicesLib/UefiHiiServicesLib.c(94): !(((INTN)(RETURN_STAT
+ASSERT_EFI_ERROR (Status = Not Found)
+ASSERT [CapsuleApp] /home/bst/android/systemready/IR2.0/arm-systemready/arm-systemready/IR/Yocto/meta-woden/build/tmp/work/generic_arm64-oe-linux/uefi-apps/1.0-r0/edk2/MdePkg/Library/DxeServicesTableLib/DxeServicesTableLib.c(58): !(((INTN)(RETURN_STATUS)(ASSERT [CapsuleApp] /home/bst/android/systemready/IR2.0/arm-systemready/arm-systemready/IR/Yocto/meta-woden/build/tmp/work/generic_arm64-oe-linux/uefi-apps/1.0-r0/edk2/MdePkg/Library/DxeServicesTableLib/DxeServicesTableLib.c(59): gDS != ((void *) 0)
 
 ASSERT_EFI_ERROR (Status = Not Found)
 ASSERT [CapsuleApp] /home/bst/android/systemready/IR2.0/arm-systemready/arm-systemready/IR/Yocto/meta-woden/build/tmp/work/generic_arm64-oe-linux/uefi-apps/1.0-r0/build/Build/MdeModule/RELEASE_GCC5/AARCH64/MdeModulePkg/Application/CapsuleApp/CapsuleApp/DE
@@ -162,16 +161,16 @@ ASSERT [CapsuleApp] /home/bst/android/systemready/IR2.0/arm-systemready/arm-syst
 ASSERT_EFI_ERROR (Status = Not Found)
 ASSERT [CapsuleApp] /home/bst/android/systemready/IR2.0/arm-systemready/arm-systemready/IR/Yocto/meta-woden/build/tmp/work/generic_arm64-oe-linux/uefi-apps/1.0-r0/edk2/MdePkg/Library/DxeHobLib/HobLib.c(48): !(((INTN)(RETURN_STATUS)(Status)) < 0)
 ASSERT [CapsuleApp] /home/bst/android/systemready/IR2.0/arm-systemready/arm-systemready/IR/Yocto/meta-woden/build/tmp/work/generic_arm64-oe-linux/uefi-apps/1.0-r0/edk2/MdePkg/Library/DxeHobLib/HobLib.c(49): mHobList != ((void *) 0)
-CapsuleApp: creating capsule descriptors at 0x7E9C3040
-CapsuleApp: capsule data starts          at 0x7E886040 with size 0xDF311
-CapsuleApp: capsule block/size              0x7E886040/0xDF311
+CapsuleApp: creating capsule descriptors at 0x7E951040
+CapsuleApp: capsule data starts          at 0x7E818040 with size 0xDF311
+CapsuleApp: capsule block/size              0x7E818040/0xDF311
 Create Boot option for capsule on disk:
   Boot0000: VenHw(E61D73B9-A384-4ACC-AEAB-82E828F3628B)/SD(0x1)/SD(0x1)/HD(1,GPT,AD9FB413-9895-4E6F-AFDF-151F73F95331,0x800,0x32000)
 Succeed to write capsule1.bin
 resetting ...
 
 BL2-NOTICE  :BL2: Built : 00:03:05, Nov  6 2025
-BL2-NOTICE  :BL2: Booting BL31 [28408]
+BL2-NOTICE  :BL2: Booting BL31 [28310]
 host->align_buffer:0000000005170000
 host->align_buffer:0000000005170000
 dwmmc0@22200000: 0, dwmmc1@22300000: 1
@@ -207,7 +206,7 @@ Applying capsule capsule1.bin succeeded.
 Reboot after firmware update.
 
 BL2-NOTICE  :BL2: Built : 00:03:05, Nov  6 2025
-BL2-NOTICE  :BL2: Booting BL31 [28312]
+BL2-NOTICE  :BL2: Booting BL31 [26706]
 host->align_buffer:0000000005170000
 host->align_buffer:0000000005170000
 dwmmc0@22200000: 0, dwmmc1@22300000: 1
@@ -219,7 +218,7 @@ U-Boot 2022.07+ (Nov 05 2026 - 14:13:59 +0800)BST C1200 ADAS CapsuleTest
 Autoboot in 3 seconds, hit ctrl+c to stop
 uhs_en:0
 trying mode HS200 (200MHz) width 4 (at 200 MHz)
-tuning best:20 fffff
+tuning best:19 7ffff
 switch to partitions #0, OK
 mmc0(part 0) is current device
 uhs_en:0
@@ -241,85 +240,74 @@ Welcome to GRUB!
 
 error: no such device: ((hd0,gpt1)/efi/boot)/EFI/BOOT/grub.cfg.
 error: serial port `com0' isn't found.
-                                                                                                                                                                                                                
-                                                                                             GNU GRUB  version 2.06                                                                                             
-                                                                                                                                                                                                                
- ┌────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐ 
- │ Linux Boot                                                                                                                                                                                                 │ 
- │*bbr/bsa                                                                                                                                                                                                    │ 
- │ SCT for Security Interface Extension (optional)                                                                                                                                                            │ 
- │ Linux Boot for Security Interface Extension (optional)                                                                                                                                                     │ 
- │                                                                                                                                                                                                            │ 
- │                                                                                                                                                                                                            │ 
- │                                                                                                                                                                                                            │ 
- │                                                                                                                                                                                                            │ 
- │                                                                                                                                                                                                            │ 
- │                                                                                                                                                                                                            │ 
- │                                                                                                                                                                                                            │ 
- │                                                                                                                                                                                                            │ 
- │                                                                                                                                                                                                            │ 
- │                                                                                                                                                                                                            │ 
- │                                                                                                                                                                                                            │ 
- │                                                                                                                                                                                                            │ 
- │                                                                                                                                                                                                            │ 
- │                                                                                                                                                                                                            │ 
- │                                                                                                                                                                                                            │ 
- │                                                                                                                                                                                                            │ 
- │                                                                                                                                                                                                            │ 
- │                                                                                                                                                                                                            │ 
- │                                                                                                                                                                                                            │ 
- │                                                                                                                                                                                                            │ 
- │                                                                                                                                                                                                            │ 
- │                                                                                                                                                                                                            │ 
- │                                                                                                                                                                                                            │ 
- │                                                                                                                                                                                                            │ 
- │                                                                                                                                                                                                            │ 
- │                                                                                                                                                                                                            │ 
- │                                                                                                                                                                                                            │ 
- └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘ 
-                                                                                                                                                                                                                
-      Use the ▲ and ▼ keys to select which entry is highlighted.                                                                                                                                                
-      Press enter to boot the selected OS, `e' to edit the commands before booting or `c' for a command-line.                                                                                                   
-                                                                                                                                                                                                                
-                                                                                                                                                                                                                
-/EndEntire                                                                                                                                                                                                      
-file path: /HardwareVendor(e61d73b9-a384-4acc-aeab-82e828f3628b)[0: ]/UnknownMessaging(1a)/UnknownMessaging(1a)/HD(1,800,32000,13b49fad95986f4e,2,2)/File(\EFI\BOOT)/File(Shell.efi)/EndEntire                  
-UEFI Interactive Shell v2.2                                                                                                                                                                                     
-EDK II                                                                                                                                                                                                          
-UEFI v2.90 (Das U-Boot, 0x20220700)                                                                                                                                                                             
-Mapping table                                                                                                                                                                                                   
-      FS0: Alias(s):HD0b:;BLK2:                                                                                                                                                                                 
-          /VenHw(e61d73b9-a384-4acc-aeab-82e828f3628b)/SD(1)/SD(1)/HD(1,GPT,ad9fb413-9895-4e6f-afdf-151f73f95331,0x800,0x32000)                                                                                 
-      FS1: Alias(s):HD0c:;BLK3:                                                                                                                                                                                 
-          /VenHw(e61d73b9-a384-4acc-aeab-82e828f3628b)/SD(1)/SD(1)/HD(2,GPT,4491cc92-efd8-49c5-b6d6-79e30947620c,0x32800,0xcf2f0)                                                                               
-      FS2: Alias(s):HD0d:;BLK4:                                                                                                                                                                                 
-          /VenHw(e61d73b9-a384-4acc-aeab-82e828f3628b)/SD(1)/SD(1)/HD(3,GPT,90489a78-a00e-4df4-9728-27a0308efe12,0x102000,0x19000)                                                                              
-     BLK0: Alias(s):                                                                                                                                                                                            
-          /VenHw(e61d73b9-a384-4acc-aeab-82e828f3628b)/eMMC(0)/eMMC(0)                                                                                                                                          
-     BLK1: Alias(s):                                                                                                                                                                                            
-          /VenHw(e61d73b9-a384-4acc-aeab-82e828f3628b)/SD(1)/SD(1)                                                                                                                                              
-No SimpleTextInputEx was found. CTRL-based features are not usable.                                                                                                                                             
-No SimpleTextInputEx was found. CTRL-based features are not usable.                                                                                                                                             
-Press ESC in 5 seconds to skip startup.nsh or any other key to continue.                                                                                                                                        
-Shell> FS0:                                                                                                                                                                                                     
-FS0:\>                                                                                                                                                                                                          
-FS0:\>                                                                                                                                                                                                          
-FS0:\> \EFI\BOOT\app\CapsuleApp.efi -E                                                                                                                                                                          
-                                                                                                                                                                                                                
-ASSERT_EFI_ERROR (Status = Not Found)                                                                                                                                                                           
-ASSERT [CapsuleApp] /home/bst/android/systemready/IR2.0/arm-systemready/arm-systemready/IR/Yocto/meta-woden/build/tmp/work/generic_arm64-oe-linux/uefi-apps/1.0-r0/edk2/MdeModulePkg/Library/UefiHiiServicesLib/UefiHiiServicesLib.c(94): !(((INTN)(RETURN_STAT                                                                                                                                                                 
-ASSERT_EFI_ERROR (Status = Not Found)                                                                                                                                                                           
-ASSERT [CapsuleApp] /home/bst/android/systemready/IR2.0/arm-systemready/arm-systemready/IR/Yocto/meta-woden/build/tmp/work/generic_arm64-oe-linux/uefi-apps/1.0-r0/edk2/MdePkg/Library/DxeServicesTableLib/DxeServicesTableLib.c(58): !(((INTN)(RETURN_STATUS)(ASSERT [CapsuleApp] /home/bst/android/systemready/IR2.0/arm-systemready/arm-systemready/IR/Yocto/meta-woden/build/tmp/work/generic_arm64-oe-linux/uefi-apps/1.0-r0/edk2/MdePkg/Library/DxeServicesTableLib/DxeServicesTableLib.c(59): gDS != ((void *) 0)                                                                                                                        
-                                                                                                                                                                                                                
-ASSERT_EFI_ERROR (Status = Not Found)                                                                                                                                                                           
-ASSERT [CapsuleApp] /home/bst/android/systemready/IR2.0/arm-systemready/arm-systemready/IR/Yocto/meta-woden/build/tmp/work/generic_arm64-oe-linux/uefi-apps/1.0-r0/build/Build/MdeModule/RELEASE_GCC5/AARCH64/MdeModulePkg/Application/CapsuleApp/CapsuleApp/DE                                                                                                                                                                 
-ASSERT_EFI_ERROR (Status = Not Found)                                                                                                                                                                           
-ASSERT [CapsuleApp] /home/bst/android/systemready/IR2.0/arm-systemready/arm-systemready/IR/Yocto/meta-woden/build/tmp/work/generic_arm64-oe-linux/uefi-apps/1.0-r0/edk2/MdePkg/Library/DxeHobLib/HobLib.c(48): !(((INTN)(RETURN_STATUS)(Status)) < 0)                                                                                                                                                                           
-ASSERT [CapsuleApp] /home/bst/android/systemready/IR2.0/arm-systemready/arm-systemready/IR/Yocto/meta-woden/build/tmp/work/generic_arm64-oe-linux/uefi-apps/1.0-r0/edk2/MdePkg/Library/DxeHobLib/HobLib.c(49): mHobList != ((void *) 0)                                                                                                                                                                                         
-##############                                                                                                                                                                                                  
-# ESRT TABLE #                                                                                                                                                                                                  
-##############                                                                                                                                                                                                  
-EFI_SYSTEM_RESOURCE_TABLE:                                                                                                                                                                                      
+
+                                                                          GNU GRUB  version 2.06
+
+ ┌──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │ Linux Boot                                                                                                                                                           │ 
+ │*bbr/bsa                                                                                                                                                              │
+ │ SCT for Security Interface Extension (optional)                                                                                                                      │
+ │ Linux Boot for Security Interface Extension (optional)                                                                                                               │
+ │                                                                                                                                                                      │
+ │                                                                                                                                                                      │
+ │                                                                                                                                                                      │
+ │                                                                                                                                                                      │
+ │                                                                                                                                                                      │
+ │                                                                                                                                                                      │
+ │                                                                                                                                                                      │
+ │                                                                                                                                                                      │
+ │                                                                                                                                                                      │
+ │                                                                                                                                                                      │
+ │                                                                                                                                                                      │
+ │                                                                                                                                                                      │
+ │                                                                                                                                                                      │
+ │                                                                                                                                                                      │
+ │                                                                                                                                                                      │
+ │                                                                                                                                                                      │
+ │                                                                                                                                                                      │ 
+ └──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+      Use the ▲ and ▼ keys to select which entry is highlighted.                                                                                                    
+      Press enter to boot the selected OS, `e' to edit the commands before booting or `c' for a command-line.                                                       
+                                                                                                                                                                         
+                                                                                                                                                                         
+/EndEntire
+file path: /HardwareVendor(e61d73b9-a384-4acc-aeab-82e828f3628b)[0: ]/UnknownMessaging(1a)/UnknownMessaging(1a)/HD(1,800,32000,13b49fad95986f4e,2,2)/File(\EFI\BOOT)
+/File(Shell.efi)/EndEntire
+UEFI Interactive Shell v2.2
+EDK II
+UEFI v2.90 (Das U-Boot, 0x20220700)
+Mapping table
+      FS0: Alias(s):HD0b:;BLK2:
+          /VenHw(e61d73b9-a384-4acc-aeab-82e828f3628b)/SD(1)/SD(1)/HD(1,GPT,ad9fb413-9895-4e6f-afdf-151f73f95331,0x800,0x32000)
+      FS1: Alias(s):HD0c:;BLK3:
+          /VenHw(e61d73b9-a384-4acc-aeab-82e828f3628b)/SD(1)/SD(1)/HD(2,GPT,4491cc92-efd8-49c5-b6d6-79e30947620c,0x32800,0xcf2f0)
+      FS2: Alias(s):HD0d:;BLK4:
+          /VenHw(e61d73b9-a384-4acc-aeab-82e828f3628b)/SD(1)/SD(1)/HD(3,GPT,90489a78-a00e-4df4-9728-27a0308efe12,0x102000,0x19000)
+     BLK0: Alias(s):
+          /VenHw(e61d73b9-a384-4acc-aeab-82e828f3628b)/eMMC(0)/eMMC(0)
+     BLK1: Alias(s):
+          /VenHw(e61d73b9-a384-4acc-aeab-82e828f3628b)/SD(1)/SD(1)
+No SimpleTextInputEx was found. CTRL-based features are not usable.
+No SimpleTextInputEx was found. CTRL-based features are not usable.
+Press ESC in 5 seconds to skip startup.nsh or any other key to continue.
+Shell> FS0:
+FS0:\> \EFI\BOOT\app\CapsuleApp.efi -E 
+
+ASSERT_EFI_ERROR (Status = Not Found)
+ASSERT [CapsuleApp] /home/bst/android/systemready/IR2.0/arm-systemready/arm-systemready/IR/Yocto/meta-woden/build/tmp/work/generic_arm64-oe-linux/uefi-apps/1.0-r0/edk2/MdeModulePkg/Library/UefiHiiServicesLib/UefiHiiServicesLib.c(94): !(((INTN)(RETURN_STAT
+ASSERT_EFI_ERROR (Status = Not Found)
+ASSERT [CapsuleApp] /home/bst/android/systemready/IR2.0/arm-systemready/arm-systemready/IR/Yocto/meta-woden/build/tmp/work/generic_arm64-oe-linux/uefi-apps/1.0-r0/edk2/MdePkg/Library/DxeServicesTableLib/DxeServicesTableLib.c(58): !(((INTN)(RETURN_STATUS)(ASSERT [CapsuleApp] /home/bst/android/systemready/IR2.0/arm-systemready/arm-systemready/IR/Yocto/meta-woden/build/tmp/work/generic_arm64-oe-linux/uefi-apps/1.0-r0/edk2/MdePkg/Library/DxeServicesTableLib/DxeServicesTableLib.c(59): gDS != ((void *) 0)
+
+ASSERT_EFI_ERROR (Status = Not Found)
+ASSERT [CapsuleApp] /home/bst/android/systemready/IR2.0/arm-systemready/arm-systemready/IR/Yocto/meta-woden/build/tmp/work/generic_arm64-oe-linux/uefi-apps/1.0-r0/build/Build/MdeModule/RELEASE_GCC5/AARCH64/MdeModulePkg/Application/CapsuleApp/CapsuleApp/DE
+ASSERT_EFI_ERROR (Status = Not Found)
+ASSERT [CapsuleApp] /home/bst/android/systemready/IR2.0/arm-systemready/arm-systemready/IR/Yocto/meta-woden/build/tmp/work/generic_arm64-oe-linux/uefi-apps/1.0-r0/edk2/MdePkg/Library/DxeHobLib/HobLib.c(48): !(((INTN)(RETURN_STATUS)(Status)) < 0)
+ASSERT [CapsuleApp] /home/bst/android/systemready/IR2.0/arm-systemready/arm-systemready/IR/Yocto/meta-woden/build/tmp/work/generic_arm64-oe-linux/uefi-apps/1.0-r0/edk2/MdePkg/Library/DxeHobLib/HobLib.c(49): mHobList != ((void *) 0)
+##############
+# ESRT TABLE #
+##############
+EFI_SYSTEM_RESOURCE_TABLE:
 FwResourceCount    - 0x1
 FwResourceCountMax - 0x1
 FwResourceVersion  - 0x1

@@ -11,9 +11,9 @@
   978930000-97a65ffff : Kernel code
   97a660000-97b11ffff : reserved
   97b120000-97b68ffff : Kernel data
-  97e150000-97e150fff : reserved
-  97e484000-97e484fff : reserved
-  97e489000-97e489fff : reserved
+  97e160000-97e160fff : reserved
+  97e492000-97e492fff : reserved
+  97e497000-97e497fff : reserved
   9ba400000-9be5fffff : reserved
 9be6bd000-9be6bdfff : reserved
 9be6be000-9be6c0fff : System RAM
