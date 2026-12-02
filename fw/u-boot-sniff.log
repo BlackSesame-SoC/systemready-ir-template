@@ -3,7 +3,7 @@ warning: phy_calibration=0xffffffff
 
 BL2-NOTICE  :BL2: Built : 00:03:05, Nov  6 2025
 Hit ctrl+x to stop autoboot: 0
-BL2-NOTICE  :BL2: Booting BL31 [3745880]
+BL2-NOTICE  :BL2: Booting BL31 [3583687]
 host->align_buffer:0000000005170000
 host->align_buffer:0000000005170000
 dwmmc0@22200000: 0, dwmmc1@22300000: 1
@@ -14,11 +14,9 @@ Address in environment is       76:96:98:5c:7a:41
 eth0: xgmac@32400000
 
 
-U-Boot 2022.07+ (Nov 05 2026 - 13:20:07 +0800)BST C1200 ADAS UPdate New
+U-Boot 2022.07+ (Nov 30 2026 - 18:53:04 +0800)BST C1200 ADAS
 
 Autoboot in 3 seconds, hit ctrl+c to stop
-u-boot> <INTERRUPT>
-u-boot> <INTERRUPT>
 u-boot> mmc dev 0
 uhs_en:0
 trying mode HS200 (200MHz) width 4 (at 200 MHz)
@@ -30,6 +28,13 @@ uhs_en:0
 trying mode SD High Speed (50MHz) width 4 (at 50 MHz)
 switch to partitions #0, OK
 mmc1 is current device
+u-boot> efidebug boot dump
+Boot0000:
+attributes: A-- (0x00000001)
+  label: UEFI Capsule On Disk
+  file_path: /VenHw(e61d73b9-a384-4acc-aeab-82e828f3628b)/eMMC(0)/eMMC(0)/HD(1,GPT,ad9fb413-9895-4e6f-afdf-151f73f95331,0x800,0x32000)
+  data:
+    00000000: b7 9b c2 4c 13 24 a2 40 b0 6d 25 3e 37 10 f5 32  ...L.$.@.m%>7..2
 u-boot> help
 ?         - alias for 'help'
 adtimg    - manipulate dtb/dtbo Android image
@@ -134,7 +139,7 @@ usb       - USB sub-system
 usbboot   - boot from USB device
 version   - print monitor, compiler and linker version
 u-boot> version
-U-Boot 2022.07+ (Nov 05 2026 - 13:20:07 +0800)BST C1200 ADAS UPdate New
+U-Boot 2022.07+ (Nov 30 2026 - 18:53:04 +0800)BST C1200 ADAS
 
 aarch64-linux-gnu-gcc (GCC) 13.0.0 20221104 (experimental) [master revision a111cfba4816765b55f4d5c82bc2b034047db92c]
 GNU ld (Linaro_Binutils-2022.11) 2.39.50.20221105
@@ -154,23 +159,28 @@ stdin=serial
 stdout=serial
 
 Environment size: 495/65532 bytes
-u-boot> printenv -e
+u-boot> printenv -e 
 PlatformLang:
     8be4df61-93ca-11d2-aa0d-00e098032b8c (EFI_GLOBAL_VARIABLE_GUID)
     NV|BS|RT, DataSize = 0x6
     00000000: 65 6e 2d 55 53 00                                en-US.
+BootOrder:
+    8be4df61-93ca-11d2-aa0d-00e098032b8c (EFI_GLOBAL_VARIABLE_GUID)
+    NV|BS|RT, DataSize = 0x2
+    00000000: 00 00                                            ..
 Boot0000:
     8be4df61-93ca-11d2-aa0d-00e098032b8c (EFI_GLOBAL_VARIABLE_GUID)
-    NV|BS|RT, DataSize = 0x78
-    00000000: 01 00 00 00 64 00 46 00 65 00 64 00 6f 00 72 00  ....d.F.e.d.o.r.
-    00000010: 61 00 00 00 04 01 2a 00 01 00 00 00 00 08 00 00  a.....*.........
-    00000020: 00 00 00 00 00 c0 12 00 00 00 00 00 dc 65 41 a7  .............eA.
-    00000030: c4 30 5d 49 a0 39 90 37 b3 98 ae fb 02 02 04 04  .0]I.9.7........
-    00000040: 36 00 5c 00 45 00 46 00 49 00 5c 00 66 00 65 00  6.\.E.F.I.\.f.e.
-    00000050: 64 00 6f 00 72 00 61 00 5c 00 73 00 68 00 69 00  d.o.r.a.\.s.h.i.
-    00000060: 6d 00 61 00 61 00 36 00 34 00 2e 00 65 00 66 00  m.a.a.6.4...e.f.
-    00000070: 69 00 00 00 7f ff 04 00                          i.......
-BootOrder:
+    NV|BS|RT, DataSize = 0x8c
+    00000000: 01 00 00 00 4c 00 55 00 45 00 46 00 49 00 20 00  ....L.U.E.F.I. .
+    00000010: 43 00 61 00 70 00 73 00 75 00 6c 00 65 00 20 00  C.a.p.s.u.l.e. .
+    00000020: 4f 00 6e 00 20 00 44 00 69 00 73 00 6b 00 00 00  O.n. .D.i.s.k...
+    00000030: 01 04 14 00 b9 73 1d e6 84 a3 cc 4a ae ab 82 e8  .....s.....J....
+    00000040: 28 f3 62 8b 03 1d 05 00 00 03 1d 05 00 00 04 01  (.b.............
+    00000050: 2a 00 01 00 00 00 00 08 00 00 00 00 00 00 00 20  *.............. 
+    00000060: 03 00 00 00 00 00 13 b4 9f ad 95 98 6f 4e af df  ............oN..
+    00000070: 15 1f 73 f9 53 31 02 02 7f ff 04 00 b7 9b c2 4c  ..s.S1.........L
+    00000080: 13 24 a2 40 b0 6d 25 3e 37 10 f5 32              .$.@.m%>7..2
+BootNext:
     8be4df61-93ca-11d2-aa0d-00e098032b8c (EFI_GLOBAL_VARIABLE_GUID)
     NV|BS|RT, DataSize = 0x2
     00000000: 00 00                                            ..
@@ -207,6 +217,10 @@ SignatureSupport:
     BS|RT|RO, DataSize = 0x20
     00000000: 26 16 c4 c1 4c 50 92 40 ac a9 41 f9 36 93 43 28  &...LP.@..A.6.C(
     00000010: a1 59 c0 a5 e4 94 a7 4a 87 b5 ab 15 5c 2b f0 72  .Y.....J....\+.r
+OsIndications:
+    8be4df61-93ca-11d2-aa0d-00e098032b8c (EFI_GLOBAL_VARIABLE_GUID)
+    NV|BS|RT, DataSize = 0x8
+    00000000: 00 00 00 00 00 00 00 00                          ........
 u-boot> bdinfo
 boot_params = 0x0000000000000000
 DRAM bank   = 0x0000000000000000
@@ -287,47 +301,6 @@ trying mode SD High Speed (50MHz) width 4 (at 50 MHz)
 u-boot> mmc list
 dwmmc0@22200000: 0 (eMMC)
 dwmmc1@22300000: 1 (SD)
-u-boot> mmc listy
-mmc - MMC sub system
-
-Usage:
-mmc info - display info of the current MMC device
-mmc read addr blk# cnt
-mmc write addr blk# cnt
-mmc erase blk# cnt
-mmc rescan [mode]
-mmc part - lists available partition on current mmc device
-mmc dev [dev] [part] [mode] - show or set current mmc device [partition] and set mode
-  - the required speed mode is passed as the index from the following list
-    [MMC_LEGACY, MMC_HS, SD_HS, MMC_HS_52, MMC_DDR_52, UHS_SDR12, UHS_SDR25,
-    UHS_SDR50, UHS_DDR50, UHS_SDR104, MMC_HS_200, MMC_HS_400, MMC_HS_400_ES]
-mmc list - lists available devices
-mmc wp - power on write protect boot partitions
-mmc hwpartition <USER> <GP> <MODE> - does hardware partitioning
-  arguments (sizes in 512-byte blocks):
-   USER - <user> <enh> <start> <cnt> <wrrel> <{on|off}>
-        : sets user data area attributes
-   GP - <{gp1|gp2|gp3|gp4}> <cnt> <enh> <wrrel> <{on|off}>
-        : general purpose partition
-   MODE - <{check|set|complete}>
-        : mode, complete set partitioning completed
-  WARNING: Partitioning is a write-once setting once it is set to complete.
-  Power cycling is required to initialize partitions after set to complete.
-mmc bootbus <dev> <boot_bus_width> <reset_boot_bus_width> <boot_mode>
- - Set the BOOT_BUS_WIDTH field of the specified device
-mmc bootpart-resize <dev> <boot part size MB> <RPMB part size MB>
- - Change sizes of boot and RPMB partitions of specified device
-mmc partconf <dev> [[varname] | [<boot_ack> <boot_partition> <partition_access>]]
- - Show or change the bits of the PARTITION_CONFIG field of the specified device
-   If showing the bits, optionally store the boot_partition field into varname
-mmc rst-function <dev> <value>
- - Change the RST_n_FUNCTION field of the specified device
-   WARNING: This is a write-once field and 0 / 1 / 2 are the only valid values.
-mmc setdsr <value> - set DSR register value
-
-u-boot> mmc list 
-dwmmc0@22200000: 0 (eMMC)
-dwmmc1@22300000: 1 (SD)
 u-boot> mmc info
 Device: dwmmc1@22300000
 Manufacturer ID: 3
@@ -345,20 +318,18 @@ Device           Device Path
 ================ ====================
 00000009bf6df230 /VenHw(e61d73b9-a384-4acc-aeab-82e828f3628b)
 00000009bffe45d8 /VenHw(e61d73b9-a384-4acc-aeab-82e828f3628b)/Uart(0,0,D,D)
-00000009bf6e49d0 /VenHw(e61d73b9-a384-4acc-aeab-82e828f3628b)/eMMC(0)/eMMC(0)
-00000009bf6e4b40 /VenHw(e61d73b9-a384-4acc-aeab-82e828f3628b)/eMMC(0)/eMMC(0)/HD(1,GPT,a74165dc-30c4-495d-a039-9037b398aefb,0x800,0x12c000)
-00000009bf6e4fb0 /VenHw(e61d73b9-a384-4acc-aeab-82e828f3628b)/eMMC(0)/eMMC(0)/HD(2,GPT,a21144fa-f992-4b1f-a4a5-74ee041ef230,0x12c800,0x400000)
-00000009bf6e5bd0 /VenHw(e61d73b9-a384-4acc-aeab-82e828f3628b)/eMMC(0)/eMMC(0)/HD(3,GPT,88874a5b-f71f-46c3-ad48-dd78e1da0640,0x52c800,0x6f4f000)
-00000009bf6e6f00 /VenHw(e61d73b9-a384-4acc-aeab-82e828f3628b)/SD(1)/SD(1)
-00000009bf6e7070 /VenHw(e61d73b9-a384-4acc-aeab-82e828f3628b)/SD(1)/SD(1)/HD(1,GPT,ad9fb413-9895-4e6f-afdf-151f73f95331,0x800,0x32000)
-00000009bf6e74e0 /VenHw(e61d73b9-a384-4acc-aeab-82e828f3628b)/SD(1)/SD(1)/HD(2,GPT,4491cc92-efd8-49c5-b6d6-79e30947620c,0x32800,0xcf2f0)
-00000009bf6e86d0 /VenHw(e61d73b9-a384-4acc-aeab-82e828f3628b)/SD(1)/SD(1)/HD(3,GPT,90489a78-a00e-4df4-9728-27a0308efe12,0x102000,0x19000)
-00000009bf6e8d00 /VenHw(e61d73b9-a384-4acc-aeab-82e828f3628b)/MAC(7696985c7a41,1)
+00000009bf6e46d0 /VenHw(e61d73b9-a384-4acc-aeab-82e828f3628b)/eMMC(0)/eMMC(0)
+00000009bf6e4840 /VenHw(e61d73b9-a384-4acc-aeab-82e828f3628b)/eMMC(0)/eMMC(0)/HD(1,GPT,ad9fb413-9895-4e6f-afdf-151f73f95331,0x800,0x32000)
+00000009bf6e57b0 /VenHw(e61d73b9-a384-4acc-aeab-82e828f3628b)/SD(1)/SD(1)
+00000009bf6e5920 /VenHw(e61d73b9-a384-4acc-aeab-82e828f3628b)/SD(1)/SD(1)/HD(1,GPT,ad9fb413-9895-4e6f-afdf-151f73f95331,0x800,0x32000)
+00000009bf6e5d50 /VenHw(e61d73b9-a384-4acc-aeab-82e828f3628b)/SD(1)/SD(1)/HD(2,GPT,4491cc92-efd8-49c5-b6d6-79e30947620c,0x32800,0xcf2f0)
+00000009bf6e6f10 /VenHw(e61d73b9-a384-4acc-aeab-82e828f3628b)/SD(1)/SD(1)/HD(3,GPT,90489a78-a00e-4df4-9728-27a0308efe12,0x102000,0x19000)
+00000009bf6ed350 /VenHw(e61d73b9-a384-4acc-aeab-82e828f3628b)/MAC(7696985c7a41,1)
 u-boot> efidebug drivers
 Driver           Name                 Image Path
 ================ ==================== ====================
-00000009bf6e7b80 <NULL>               <built-in>
-u-boot> efidebug dh
+00000009bf6ed1b0 <NULL>               <built-in>
+u-boot> efidebug dh     
 Handle           Protocols
 ================ ====================
 
@@ -375,57 +346,50 @@ Handle           Protocols
 
 00000009bffe45d8  /VenHw(e61d73b9-a384-4acc-aeab-82e828f3628b)/Uart(0,0,D,D)
 
-00000009bf6e49d0  /VenHw(e61d73b9-a384-4acc-aeab-82e828f3628b)/eMMC(0)/eMMC(0)
+00000009bf6e46d0  /VenHw(e61d73b9-a384-4acc-aeab-82e828f3628b)/eMMC(0)/eMMC(0)
   Block IO
 
-00000009bf6e4b40  /VenHw(e61d73b9-a384-4acc-aeab-82e828f3628b)/eMMC(0)/eMMC(0)/HD(1,GPT,a74165dc-30c4-495d-a039-9037b398aefb,0x800,0x12c000)
-  Block IO
-  System Partition
-  Simple File System
-
-00000009bf6e4fb0  /VenHw(e61d73b9-a384-4acc-aeab-82e828f3628b)/eMMC(0)/eMMC(0)/HD(2,GPT,a21144fa-f992-4b1f-a4a5-74ee041ef230,0x12c800,0x400000)
-  Block IO
-
-00000009bf6e5bd0  /VenHw(e61d73b9-a384-4acc-aeab-82e828f3628b)/eMMC(0)/eMMC(0)/HD(3,GPT,88874a5b-f71f-46c3-ad48-dd78e1da0640,0x52c800,0x6f4f000)
-  Block IO
-
-00000009bf6e6f00  /VenHw(e61d73b9-a384-4acc-aeab-82e828f3628b)/SD(1)/SD(1)
-  Block IO
-
-00000009bf6e7070  /VenHw(e61d73b9-a384-4acc-aeab-82e828f3628b)/SD(1)/SD(1)/HD(1,GPT,ad9fb413-9895-4e6f-afdf-151f73f95331,0x800,0x32000)
+00000009bf6e4840  /VenHw(e61d73b9-a384-4acc-aeab-82e828f3628b)/eMMC(0)/eMMC(0)/HD(1,GPT,ad9fb413-9895-4e6f-afdf-151f73f95331,0x800,0x32000)
   Block IO
   System Partition
   Simple File System
 
-00000009bf6e74e0  /VenHw(e61d73b9-a384-4acc-aeab-82e828f3628b)/SD(1)/SD(1)/HD(2,GPT,4491cc92-efd8-49c5-b6d6-79e30947620c,0x32800,0xcf2f0)
+00000009bf6e57b0  /VenHw(e61d73b9-a384-4acc-aeab-82e828f3628b)/SD(1)/SD(1)
+  Block IO
+
+00000009bf6e5920  /VenHw(e61d73b9-a384-4acc-aeab-82e828f3628b)/SD(1)/SD(1)/HD(1,GPT,ad9fb413-9895-4e6f-afdf-151f73f95331,0x800,0x32000)
   Block IO
   Simple File System
 
-00000009bf6e86d0  /VenHw(e61d73b9-a384-4acc-aeab-82e828f3628b)/SD(1)/SD(1)/HD(3,GPT,90489a78-a00e-4df4-9728-27a0308efe12,0x102000,0x19000)
+00000009bf6e5d50  /VenHw(e61d73b9-a384-4acc-aeab-82e828f3628b)/SD(1)/SD(1)/HD(2,GPT,4491cc92-efd8-49c5-b6d6-79e30947620c,0x32800,0xcf2f0)
   Block IO
   Simple File System
 
-00000009bf6e7b80  Driver Binding
+00000009bf6e6f10  /VenHw(e61d73b9-a384-4acc-aeab-82e828f3628b)/SD(1)/SD(1)/HD(3,GPT,90489a78-a00e-4df4-9728-27a0308efe12,0x102000,0x19000)
+  Block IO
+  Simple File System
 
-00000009bf6e7bf0  Firmware Management
+00000009bf6ed1b0  Driver Binding
 
-00000009bf6e8d00  /VenHw(e61d73b9-a384-4acc-aeab-82e828f3628b)/MAC(7696985c7a41,1)
+00000009bf6ed220  Firmware Management
+
+00000009bf6ed350  /VenHw(e61d73b9-a384-4acc-aeab-82e828f3628b)/MAC(7696985c7a41,1)
   Simple Network
   PXE Base Code
-u-boot> efidebug memmap 
+u-boot> efidebug memmap
 Type             Start            End              Attributes
 ================ ================ ================ ==========
-CONVENTIONAL     00000008c0000000-00000009be6b8000 WB
-LOADER DATA      00000009be6b8000-00000009be6b9000 WB
-BOOT DATA        00000009be6b9000-00000009be6ba000 WB
-RUNTIME DATA     00000009be6ba000-00000009be6bb000 WB|RT
-BOOT DATA        00000009be6bb000-00000009be6be000 WB
+CONVENTIONAL     00000008c0000000-00000009be6bc000 WB
+LOADER DATA      00000009be6bc000-00000009be6bd000 WB
+BOOT DATA        00000009be6bd000-00000009be6be000 WB
 RUNTIME DATA     00000009be6be000-00000009be6bf000 WB|RT
-BOOT DATA        00000009be6bf000-00000009be6c1000 WB
-RUNTIME DATA     00000009be6c1000-00000009be6c3000 WB|RT
-BOOT DATA        00000009be6c3000-00000009be6c4000 WB
-RUNTIME DATA     00000009be6c4000-00000009be6c8000 WB|RT
-BOOT DATA        00000009be6c8000-00000009be6db000 WB
+BOOT DATA        00000009be6bf000-00000009be6c2000 WB
+RUNTIME DATA     00000009be6c2000-00000009be6c3000 WB|RT
+BOOT DATA        00000009be6c3000-00000009be6c5000 WB
+RUNTIME DATA     00000009be6c5000-00000009be6c7000 WB|RT
+BOOT DATA        00000009be6c7000-00000009be6c8000 WB
+RUNTIME DATA     00000009be6c8000-00000009be6cc000 WB|RT
+BOOT DATA        00000009be6cc000-00000009be6db000 WB
 LOADER DATA      00000009be6db000-00000009bfee0000 WB
 RUNTIME CODE     00000009bfee0000-00000009bfef0000 WB|RT
 LOADER DATA      00000009bfef0000-00000009c0000000 WB
@@ -435,14 +399,15 @@ eb66918a-7eef-402a-842e-931d21c38ae9 (Runtime properties)
 f2fd1544-9794-4a2c-992e-e5bbcf20e394 (f2fd1544-9794-4a2c-992e-e5bbcf20e394)
 u-boot> efidebug query 
 Max storage size 16360
-Remaining storage size 15472
+Remaining storage size 15328
 Max variable size 16328
 u-boot> efidebug boot dump
 Boot0000:
 attributes: A-- (0x00000001)
-  label: Fedora
-  file_path: /HD(1,GPT,a74165dc-30c4-495d-a039-9037b398aefb,0x800,0x12c000)/\EFI\fedora\shimaa64.efi
+  label: UEFI Capsule On Disk
+  file_path: /VenHw(e61d73b9-a384-4acc-aeab-82e828f3628b)/eMMC(0)/eMMC(0)/HD(1,GPT,ad9fb413-9895-4e6f-afdf-151f73f95331,0x800,0x32000)
   data:
+    00000000: b7 9b c2 4c 13 24 a2 40 b0 6d 25 3e 37 10 f5 32  ...L.$.@.m%>7..2
 u-boot> efidebug capsule esrt
 ========================================
 ESRT: fw_resource_count=1
@@ -457,7 +422,7 @@ ESRT: capsule_flags=0
 ESRT: last_attempt_version=0
 ESRT: last_attempt_status=success
 ========================================
-u-boot> bootefi hello ${fdtcontrladdr}
+u-boot> bootefi hello ${fdtcontroladdr}
 Booting /MemoryMapped(0x0,0x9bff82430,0x11e0)
 Hello, world!
 Running on UEFI 2.9
@@ -502,9 +467,7 @@ Installed device path protocols:
 /VenHw(e61d73b9-a384-4acc-aeab-82e828f3628b)
 /VenHw(e61d73b9-a384-4acc-aeab-82e828f3628b)/Uart(0,0,D,D)
 /VenHw(e61d73b9-a384-4acc-aeab-82e828f3628b)/eMMC(0)/eMMC(0)
-/VenHw(e61d73b9-a384-4acc-aeab-82e828f3628b)/eMMC(0)/eMMC(0)/HD(1,GPT,a74165dc-30c4-495d-a039-9037b398aefb,0x800,0x12c000)
-/VenHw(e61d73b9-a384-4acc-aeab-82e828f3628b)/eMMC(0)/eMMC(0)/HD(2,GPT,a21144fa-f992-4b1f-a4a5-74ee041ef230,0x12c800,0x400000)
-/VenHw(e61d73b9-a384-4acc-aeab-82e828f3628b)/eMMC(0)/eMMC(0)/HD(3,GPT,88874a5b-f71f-46c3-ad48-dd78e1da0640,0x52c800,0x6f4f000)
+/VenHw(e61d73b9-a384-4acc-aeab-82e828f3628b)/eMMC(0)/eMMC(0)/HD(1,GPT,ad9fb413-9895-4e6f-afdf-151f73f95331,0x800,0x32000)
 /VenHw(e61d73b9-a384-4acc-aeab-82e828f3628b)/SD(1)/SD(1)
 /VenHw(e61d73b9-a384-4acc-aeab-82e828f3628b)/SD(1)/SD(1)/HD(1,GPT,ad9fb413-9895-4e6f-afdf-151f73f95331,0x800,0x32000)
 /VenHw(e61d73b9-a384-4acc-aeab-82e828f3628b)/SD(1)/SD(1)/HD(2,GPT,4491cc92-efd8-49c5-b6d6-79e30947620c,0x32800,0xcf2f0)
@@ -660,7 +623,7 @@ Setting up 'real time clock'
 Setting up 'real time clock' succeeded
 
 Executing 'real time clock'
-Time according to real time clock: 2026-11-05 05:20:07
+Time according to real time clock: 2026-11-30 10:53:04
 Executing 'real time clock' succeeded
 
 Setting up 'simple network protocol'
@@ -725,7 +688,8 @@ Color palette
 000000000000000e000000000000001e000000000000002e000000000000003e000000000000004e000000000000005e000000000000006e000000000000007e
 000000000000000f000000000000001f000000000000002f000000000000003f000000000000004f000000000000005f000000000000006f000000000000007f
 Testing cursor column update
-                                                                                                                                                                        𑀅𑀢
+
+𑀅𑀢3
 Executing 'text output' succeeded
 
 Setting up 'task priority levels'
@@ -792,15 +756,14 @@ Preparing for reset. Press any key...
 resetting ...
 
 BL2-NOTICE  :BL2: Built : 00:03:05, Nov  6 2025
-BL2-NOTICE  :BL2: Booting BL31 [27909]
+BL2-NOTICE  :BL2: Booting BL31 [28209]
 host->align_buffer:0000000005170000
 host->align_buffer:0000000005170000
 dwmmc0@22200000: 0, dwmmc1@22300000: 1
 Net:   eth0: xgmac@32400000
 
 
-U-Boot 2022.07+ (Nov 05 2026 - 13:20:07 +0800)BST C1200 ADAS UPdate New
+U-Boot 2022.07+ (Nov 30 2026 - 18:53:04 +0800)BST C1200 ADAS
 
 Autoboot in 3 seconds, hit ctrl+c to stop
-u-boot> <INTERRUPT>
 u-boot> 

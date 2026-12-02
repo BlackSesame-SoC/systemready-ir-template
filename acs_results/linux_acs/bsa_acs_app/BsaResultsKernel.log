@@ -1,26 +1,26 @@
-[   13.059890]  PE_INFO: Number of PE detected       :    4 
-[   13.059910]  PCIE_INFO: Number of ECAM regions    :    0 
-[   13.059925]  Peripheral: Num of USB controllers   :    0 
-[   13.059928]  Peripheral: Num of SATA controllers  :    0 
-[   13.059931]  Peripheral: Num of UART controllers  :    0 
-[   13.059935]  DMA_INFO: Number of DMA CTRL in PCIe :    0 
-[   13.059944]  SMMU_INFO: Number of SMMU CTRL       :    0 
-[   13.059987] 
-[   13.059987] Operating System View:
-[   13.059992]  104 : Addressability                        
-[   13.059992]        Checkpoint --  1                           : Result:  SKIPPED 
-[   13.060001] 
-[   13.060001]       One or more Memory tests failed or were skipped.
-[   13.060033] 
-[   13.060033] Operating System View:
-[   13.060036]  605 : Memory Attribute of DMA               
-[   13.060036]        No DMA controllers detected...    
-[   13.060036]        Checkpoint --  3                           : Result:  SKIPPED 
-[   13.060047] 
-[   13.060047]       One or more Peripheral tests failed or were skipped.
-[   13.060079] 
-[   13.060079]       *** No ECAM region found, Skipping PCIE tests *** 
-[   13.060082] 
-[   13.060082]      ------------------------------------------------------------
-[   13.060082]       Total Tests Run =  2, Tests Passed =  0, Tests Failed =  0 
-[   13.060082]      ------------------------------------------------------------
+[   17.072807]  PE_INFO: Number of PE detected       :    4 
+[   17.084643]  PCIE_INFO: Number of ECAM regions    :    0 
+[   17.121405]  Peripheral: Num of USB controllers   :    0 
+[   17.145389]  Peripheral: Num of SATA controllers  :    0 
+[   17.173388]  Peripheral: Num of UART controllers  :    0 
+[   17.201390]  DMA_INFO: Number of DMA CTRL in PCIe :    0 
+[   17.229396]  SMMU_INFO: Number of SMMU CTRL       :    0 
+[   17.253448] 
+[   17.253448] Operating System View:
+[   17.281393]  104 : Addressability                        
+[   17.281393]        Checkpoint --  1                           : Result:  SKIPPED 
+[   17.321388] 
+[   17.321388]       One or more Memory tests failed or were skipped.
+[   17.349425] 
+[   17.349425] Operating System View:
+[   17.373395]  605 : Memory Attribute of DMA               
+[   17.373395]        No DMA controllers detected...    
+[   17.373395]        Checkpoint --  3                           : Result:  SKIPPED 
+[   17.413388] 
+[   17.413388]       One or more Peripheral tests failed or were skipped.
+[   17.441446] 
+[   17.441446]       *** No ECAM region found, Skipping PCIE tests *** 
+[   17.477395] 
+[   17.477395]      ------------------------------------------------------------
+[   17.477395]       Total Tests Run =  2, Tests Passed =  0, Tests Failed =  0 
+[   17.477395]      ------------------------------------------------------------
