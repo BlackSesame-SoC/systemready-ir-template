@@ -1,0 +1,34 @@
+05160000-0517ffff : reserved
+20008000-2000801f : serial
+22200000-22200fff : 22200000.mmc mmc@22200000
+22300000-22300fff : 22300000.mmc mmc@22300000
+23006000-23006fff : 22200000.mmc mmc@22200000
+23007000-23007fff : 22300000.mmc mmc@22300000
+32800000-3280ffff : GICD
+32880000-3297ffff : GICR
+8c0000000-9be6bafff : System RAM
+  8c7f00000-8c7f03fff : reserved
+  979900000-97b1affff : Kernel code
+  97b1b0000-97b8affff : reserved
+  97b8b0000-97bccffff : Kernel data
+  97de00000-97de00fff : reserved
+  97e02b000-97e02bfff : reserved
+  97e02f000-97e02ffff : reserved
+  9ba400000-9be5fffff : reserved
+9be6bb000-9be6bbfff : reserved
+9be6bc000-9be6befff : System RAM
+  9be6bd000-9be6bdfff : reserved
+9be6bf000-9be6bffff : reserved
+9be6c0000-9be6c1fff : System RAM
+9be6c2000-9be6c7fff : reserved
+9be6c8000-9bfedffff : System RAM
+  9bf17b000-9bf77bfff : reserved
+  9bf77c000-9bf7cbfff : reserved
+  9bf7ce000-9bf7cffff : reserved
+  9bf7d0000-9bf7d0fff : reserved
+  9bf7d1000-9bf7e5fff : reserved
+  9bf7e6000-9bf7e9fff : reserved
+  9bf7ea000-9bfedffff : reserved
+9bfee0000-9bfeeffff : reserved
+9bfef0000-9bfffffff : System RAM
+  9bfef0000-9bfffffff : reserved

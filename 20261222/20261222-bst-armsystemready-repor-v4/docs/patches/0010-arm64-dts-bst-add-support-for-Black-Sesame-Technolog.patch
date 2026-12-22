@@ -1,0 +1,47 @@
+From b8c7c9fb9e895e1fbdc631f30ed222f914291581 Mon Sep 17 00:00:00 2001
+From: Albert Yang <yangzh0906@thundersoft.com>
+Date: Thu, 16 Oct 2025 20:05:56 +0800
+Subject: [PATCH 10/10] arm64: dts: bst: add support for Black Sesame
+ Technologies C1200 CDCU1.0 board
+
+Add device tree support for the Black Sesame Technologies (BST) C1200
+CDCU1.0 ADAS 4C2G platform. This platform is based on the BST C1200 SoC
+family.
+The changes include:
+- Adding a new BST device tree directory
+- Adding Makefile entries to build the BST platform device trees
+- Adding the device tree for the BST C1200 CDCU1.0 ADAS 4C2G board
+This board features a quad-core Cortex-A78 CPU, and various peripherals
+including UART, and interrupt controller.
+
+Signed-off-by: Albert Yang <yangzh0906@thundersoft.com>
+Signed-off-by: Arnd Bergmann <arnd@arndb.de>
+---
+ arch/arm64/boot/dts/Makefile     | 1 +
+ arch/arm64/boot/dts/bst/Makefile | 2 ++
+ 2 files changed, 3 insertions(+)
+ create mode 100644 arch/arm64/boot/dts/bst/Makefile
+
+diff --git a/arch/arm64/boot/dts/Makefile b/arch/arm64/boot/dts/Makefile
+index 7b107fa7414b..7fb63efaa829 100644
+--- a/arch/arm64/boot/dts/Makefile
++++ b/arch/arm64/boot/dts/Makefile
+@@ -10,6 +10,7 @@ subdir-y += apple
+ subdir-y += arm
+ subdir-y += bitmain
+ subdir-y += broadcom
++subdir-y += bst
+ subdir-y += cavium
+ subdir-y += exynos
+ subdir-y += freescale
+diff --git a/arch/arm64/boot/dts/bst/Makefile b/arch/arm64/boot/dts/bst/Makefile
+new file mode 100644
+index 000000000000..4c1b8b4cdad8
+--- /dev/null
++++ b/arch/arm64/boot/dts/bst/Makefile
+@@ -0,0 +1,2 @@
++# SPDX-License-Identifier: GPL-2.0
++dtb-$(CONFIG_ARCH_BST) += bstc1200-cdcu1.0-adas_4c2g.dtb
+-- 
+2.50.1
+

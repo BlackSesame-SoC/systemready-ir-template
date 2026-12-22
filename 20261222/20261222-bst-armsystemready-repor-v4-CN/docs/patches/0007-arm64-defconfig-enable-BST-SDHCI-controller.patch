@@ -1,0 +1,31 @@
+From 86ac0d5a358967e4df343c7f737d509221c465fb Mon Sep 17 00:00:00 2001
+From: Albert Yang <yangzh0906@thundersoft.com>
+Date: Fri, 12 Jun 2026 08:42:49 +0800
+Subject: [PATCH 07/10] arm64: defconfig: enable BST SDHCI controller
+
+Enable CONFIG_MMC_SDHCI_BST to support eMMC on Black Sesame
+Technologies C1200 boards.
+
+Signed-off-by: Albert Yang <yangzh0906@thundersoft.com>
+Acked-by: Gordon Ge <gordon.ge@bst.ai>
+Signed-off-by: Gordon Ge <gordon.ge@bst.ai>
+(cherry picked from commit 22ca5df7c9d25077e44e33fb5751583aa79ee21a)
+---
+ arch/arm64/configs/defconfig | 1 +
+ 1 file changed, 1 insertion(+)
+
+diff --git a/arch/arm64/configs/defconfig b/arch/arm64/configs/defconfig
+index 5b167649097e..398bde8dbd03 100644
+--- a/arch/arm64/configs/defconfig
++++ b/arch/arm64/configs/defconfig
+@@ -919,6 +919,7 @@ CONFIG_MMC_SDHCI_OF_ESDHC=y
+ CONFIG_MMC_SDHCI_CADENCE=y
+ CONFIG_MMC_SDHCI_ESDHC_IMX=y
+ CONFIG_MMC_SDHCI_TEGRA=y
++CONFIG_MMC_SDHCI_BST=y
+ CONFIG_MMC_SDHCI_F_SDH30=y
+ CONFIG_MMC_MESON_GX=y
+ CONFIG_MMC_SDHCI_MSM=y
+-- 
+2.50.1
+
